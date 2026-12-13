@@ -1,25 +1,27 @@
-# 核心推理（从已知推未知、从现象抽机制）
+# Core Inference (核心推理)
 
-## 1. 演绎与归谬（Deduction & Reductio）
-- **适用局面**：前提、公理、需求或硬约束已经给定，需要知道必然推出什么、隐含代价在哪，或快速排除不可能路线。
-- **核心动作**：锁死已定前提，严格沿逻辑链一环扣一环推向非显然的下游必然结论；对可疑方案或命题，直接假设它成立并往深处推演，观察是否与硬约束相撞（归谬剪枝）。
-- **必出产物**：基于已定前提出发的必然推论（或撞墙矛盾点），以及随之而来的隐含代价。
-- **做实关键**：每一步只依赖前文已明示的前提；凡需补加额外假设处，当场标明「补入假设 X」。
+Derive necessary consequences from fixed premises, extract mechanisms from scattered evidence, diagnose anomalies, and reason across unfamiliar domains.
 
-## 2. 归纳抽机制与边界（Induction & Scope）
-- **适用局面**：面对多个零散样本、论文、实验记录、日志或历史案例，需要提炼可复用规律。
-- **核心动作**：跨样本剥离表层辞藻，抽象出共享的**结构机制**；随后主动构造边界样本，刻画该规律成立的前提范围与失效拐点。
-- **必出产物**：一条可迁移的机制陈述 + 明确适用边界 + 至少 1 个能打破该规律的边界/反例条件。
-- **做实关键**：区分「样本巧合」与「结构必然」——把规律放到换了表皮的新场景里试跑，验证机制本身是否仍成立。
+## 1. Deduction & Reductio ad absurdum (演绎与归谬)
+- **Trigger**: Premises, axioms, requirements, or hard constraints are fixed, and you need their unavoidable consequences, hidden costs, or fast pruning of impossible paths.
+- **Execution**: Lock the stated premises and chain valid entailments step-by-step to non-obvious downstream consequences. To test a suspect claim or design, assume it holds and follow its implications until they collide with a hard constraint (*reductio ad absurdum*).
+- **Deliverable**: Necessary downstream entailments (or the exact contradiction point) plus any implied costs.
+- **Check**: Ground every inference strictly in stated premises; whenever a bridge requires an unstated assumption, label it explicitly as `Added assumption: X` to expose hidden leaps.
 
-## 3. 溯因与区分检验（Abduction & Discriminating Test）
-- **适用局面**：出现反常结果、矛盾现象、意外失败或难以解释的行为，需要定位真实根因。
-- **核心动作**：一次列出 2–4 个**机制本质不同**、且都能解释全部已知现象的候选假说；找出它们预测结果分叉最大的位置，设计最便宜的区分性观测或实验。
-- **必出产物**：按现象覆盖度排序的 2–4 个候选机制 + **1 个能一刀分开它们的最小检验动作**（写明不同观测结果分别指向哪个假说）。
-- **做实关键**：优先挑能一次淘汰多个假说的分叉点观测，把注意力放在区分机制而非搜集泛泛佐证。
+## 2. Induction & Scope (归纳抽机制与边界)
+- **Trigger**: Scattered samples, papers, experiment logs, or historical cases need to be synthesized into a reusable law.
+- **Execution**: Strip surface phrasing across cases to abstract the shared **structural mechanism**. Then construct boundary cases to map the validity scope and the failure inflection point.
+- **Deliverable**: One transferable mechanism statement + explicit validity scope + at least one boundary condition or counterexample that breaks it.
+- **Check**: Separate sample coincidence from structural necessity by testing the mechanism on a re-skinned scenario; a real mechanism survives surface changes.
 
-## 4. 结构类比与断裂点（Structural Analogy）
-- **适用局面**：面对全新、无先例或陌生领域的问题，既无现成公理也缺足够样本。
-- **核心动作**：寻找成熟领域中**关系骨架同构**（实体角色、约束关系、流向一一对应）的已解问题，迁移其解法机制；逐项核对两域差异，明确标出类比在哪里断裂。
-- **必出产物**：源域与目标域的结构映射 + 迁移出的候选解法 + **类比断裂处及对应的本地修正**。
-- **做实关键**：只映射因果与结构关系；断裂点往往正是目标问题最需要定制设计的核心部位。
+## 3. Abduction & Discriminating Test (溯因与区分检验)
+- **Trigger**: An anomaly, contradiction, unexpected failure, or puzzling behavior requires locating the true root cause.
+- **Execution**: Propose 2–4 candidate hypotheses with **genuinely distinct mechanisms**, each explaining all observed facts. Find where their predictions diverge most sharply and design the cheapest observation or experiment that separates them.
+- **Deliverable**: 2–4 candidate mechanisms ranked by explanatory coverage + **one minimal discriminating test** mapping each outcome to the hypothesis it confirms or eliminates.
+- **Check**: Prioritize fork points that eliminate multiple hypotheses in a single observation, optimizing for discrimination rather than generic confirming evidence.
+
+## 4. Structural Analogy (结构类比与断裂点)
+- **Trigger**: A novel, unprecedented, or unfamiliar problem lacks both established axioms and sufficient data.
+- **Execution**: Find a solved problem in a mature domain with an **isomorphic relational skeleton** (aligned entity roles, constraints, and flows) and transfer its solution mechanism. Audit differences between source and target item-by-item to mark where the analogy breaks.
+- **Deliverable**: Source-to-target structural mapping + transferred candidate solution + **explicit breakdown points with local adaptations**.
+- **Check**: Map causal and structural relations rather than surface similarity; breakdown points pinpoint where bespoke target-domain design is required.

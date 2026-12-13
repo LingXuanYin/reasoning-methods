@@ -1,25 +1,27 @@
-# 不确定性下注与破局（破二选一、破瘫痪、向前推进）
+# Uncertainty, Commitment & Breakthrough (不确定性下注与破局)
 
-## 13. 概率更新与翻盘点（Belief Updating & Crux）
-- **适用局面**：信息不全但必须判断或押注，或新证据到来后需要决定是否调整原有判断。
-- **核心动作**：先定粗略基率与当前信心区间；再看新证据在「假设成立」vs「假设不成立」下出现的相对可能性，据此更新判断；提炼出**唯一会让结论翻转的关键变量（翻盘点 / Crux）**。
-- **必出产物**：明确押注与信心区间 + 写成「**推荐 X；若 Y 成立则改选 Z**」的翻盘条件。
-- **做实关键**：把握不足时同样给出当下最优押注并标明翻盘点，把拉锯争论转化成可验证的分水岭。
+Commit under incomplete information, balance acting against researching, unlock open-ended goals, and dissolve false binaries.
 
-## 14. 可逆性与信息价值（Reversibility & Value of Information）
-- **适用局面**：在「立刻动手试」和「继续调研论证」之间摇摆。
-- **核心动作**：判定决策的**可逆程度**与**盈亏不对称性**（错了的代价 vs 对了的收益）；同时估算「获取一条关键信息的成本，以及这条信息是否真会改变接下来的行动」。
-- **必出产物**：可逆且试错便宜的直接选快路执行；不可逆或高代价的先花最小成本买能改变决策的那一条信息（原型、小样、一次实测）。
-- **做实关键**：凡是无论查出什么结果都不会改变下一步行动的调研，信息价值为零，直接跳过进入执行。
+## 13. Belief Updating & Crux (概率更新与翻盘点)
+- **Trigger**: A decision or bet is needed despite incomplete information, or new evidence arrives that may alter a prior call.
+- **Execution**: Set a rough base rate and current confidence band. Evaluate the likelihood of the new evidence under the hypothesis versus its negation, update belief accordingly, and isolate the **single decisive variable (crux)** that would reverse the conclusion.
+- **Deliverable**: Explicit current bet and confidence band + falsifiable flip condition written as **`Recommend X; switch to Z if Y holds`**.
+- **Check**: Even under low confidence, state the best current bet alongside its crux so circular debate turns into one testable dividing line.
 
-## 15. 逆向求解（Inversion & Back-chaining）
-- **适用局面**：正向目标太空、路径太多，或者卡在不知道第一步该做什么。
-- **核心动作**：两种切法按需择一——① **终态倒推**：锁死目标终态，逐层反推「要达到它，前一步必须先满足什么必要条件」，一直倒推到当下最先缺的那一块；② **必败倒推**：列出一定会导致彻底失败的条件，把它们从方案里结构性清除。
-- **必出产物**：从终态反推出来的第一推动步骤，或通过清除必败条件逼出来的清晰约束集。
-- **做实关键**：倒推只保留「必要条件」，剔除「有则更好」的装饰项，直指最先缺口。
+## 14. Reversibility & Value of Information (可逆性与信息价值)
+- **Trigger**: Hesitation between acting immediately to test an idea versus spending more time researching and analyzing.
+- **Execution**: Assess **reversibility** (two-way vs. one-way door) and **payoff asymmetry** (downside if wrong vs. upside if right). Estimate the cost of acquiring a key fact and check whether any plausible answer would change the next action.
+- **Deliverable**: Fast-path execution for reversible, low-cost bets; or a minimal, targeted information purchase (prototype, small sample, single benchmark) for irreversible, high-cost bets.
+- **Check**: Any investigation whose possible outcomes all lead to the same next action has zero Value of Information—skip it and proceed to action.
 
-## 16. 辩证升维（Dialectical Synthesis）
-- **适用局面**：两个方向、目标或观点各自都有硬道理却正面冲突，陷入痛苦二选一。
-- **核心动作**：先把冲突双方各自守护的核心价值都拉到最强版本；追问**「为什么这两者必须互斥？」**，挖出制造对立的**隐藏共享前提**；拆掉或替换该前提，构造同时满足双方核心诉求的第三条解（若该前提确为硬约束，则给出按条件切换的明确边界）。
-- **必出产物**：双方各自不可退让的核心诉求 + 隐藏共享前提 + 破掉该前提的新方案（或清晰的分场景切换线）。
-- **做实关键**：追求抬高维度兼得，或划清条件边界明确择一，产出比原选项更锐利的解。
+## 15. Inversion & Back-chaining (逆向求解)
+- **Trigger**: A forward goal is too open-ended, candidate paths explode, or the first concrete step is unclear.
+- **Execution**: Pick one of two reverse cuts: (1) **Back-chaining from end-state**—lock the target end-state and step backward asking "what necessary precondition must immediately precede this?" until reaching the first missing piece today; (2) **Inversion via failure modes**—list conditions guaranteed to cause total failure and structurally eliminate them.
+- **Deliverable**: The concrete first-mover action derived from end-state prerequisites, or a crisp constraint set forced by eliminating guaranteed failure modes.
+- **Check**: Retain strictly *necessary* conditions while back-chaining; strip "nice-to-have" ornaments so the true first gap stands out.
+
+## 16. Dialectical Synthesis (辩证升维)
+- **Trigger**: Two goals, directions, or viewpoints each carry real merit yet collide head-on in a painful either-or trade-off.
+- **Execution**: Steelman both sides to the strongest version of the core value each protects. Ask **"why must these two be mutually exclusive?"** to expose the **hidden shared premise** creating the conflict. Dissolve or replace that premise to construct a third option honoring both values—or, if the premise is a true hard constraint, define the exact conditional boundary for choosing each.
+- **Deliverable**: Each side's non-negotiable core value + the exposed hidden shared premise + a third-way design breaking it (or an explicit conditional switching line).
+- **Check**: Elevate a dimension to satisfy both values, or draw a sharp conditional boundary rather than settling for a weak compromise.

@@ -1,19 +1,21 @@
-# 因果、反馈与多方博弈（把方案放进会动的世界）
+# Causality, Feedback & Multi-Agent Dynamics (因果、反馈与多方博弈)
 
-## 10. 反事实对照与消融（Counterfactual & Ablation）
-- **适用局面**：需要确认 A 是否真是 B 的原因，或评估某个改动、变量、策略到底有没有真实贡献。
-- **核心动作**：构造明确的反事实基线——「拿掉 A、其余条件保持不变，B 还会发生吗？」；在排查、实验或复盘中设计最小消融或二分对照（关掉一半、去掉单变量、对比仅差这一个因素的样本）。
-- **必出产物**：明确的对照基线或最小消融动作 + 剥离伴随因素后的因果归因判断。
-- **做实关键**：优先寻找「做了 A 却没出 B」或「没做 A 也出了 B」的对照样本，一眼分开真因与伴随相关。
+Test whether interventions truly work, trace delayed systemic feedback, and predict equilibrium behavior among adaptive actors.
 
-## 11. 因果链与二阶反馈（Causal Chain & Second-Order Effects）
-- **适用局面**：单点改动可能牵一发而动全身，或者一个问题反复发作、越修越偏。
-- **核心动作**：顺着机制推演 `改动 → 一阶直接效果 → 系统变量或行为变化 → 正/负反馈回路与时间延迟 → 长期稳态`；定位放大震荡的回路或真正决定稳态的上游杠杆点。
-- **必出产物**：关键因果链与反馈回路 + 非直观的二阶后果 + 能改变长期稳态的杠杆点。
-- **做实关键**：重点盯两类结构——带长延迟的负反馈（易引发过调与震荡）和自增强的正反馈（易引发雪崩或锁定）。
+## 10. Counterfactual & Ablation (反事实对照与消融)
+- **Trigger**: You need to confirm whether A genuinely causes B, or whether a change, variable, or tactic delivers real contribution.
+- **Execution**: Build an explicit counterfactual baseline: "Remove A while holding everything else fixed—does B still occur?" In debugging, experiments, or postmortems, run a minimal ablation or binary split (toggle half, drop one variable, or compare pairs differing only in A).
+- **Deliverable**: Clear baseline or minimal ablation test + causal attribution with confounding factors stripped out.
+- **Check**: Seek contrastive cases (`A present without B`, or `B present without A`) to separate true causation from co-occurring correlation cleanly.
 
-## 12. 激励与多方博弈（Incentives & Strategic Equilibrium）
-- **适用局面**：问题牵涉活的决策主体（用户、合作方、竞争对手、审查者、多个 Agent），各方都会按自身利益动态回应。
-- **核心动作**：逐方写出真实目标、成本与信息差，追问**每一方在这个规则或设计下最省力、最有利的应对是什么**；顺着各方最佳应对往前推两步，看系统最终会滑向哪个均衡点。
-- **必出产物**：各方真实激励与理性应对 + 规则真实运行后的稳态均衡 + 让激励自然对齐的改法。
-- **做实关键**：以真实成本与收益预测行为；若某个设计依赖某方持续「自觉吃亏」，真实均衡一定会偏离预期。
+## 11. Causal Chain & Second-Order Effects (因果链与二阶反馈)
+- **Trigger**: A local change risks system-wide side effects, or a recurring issue worsens across successive fixes.
+- **Execution**: Trace the mechanism forward: `change → first-order direct effect → state or behavior shift → reinforcing/balancing feedback loops and time delays → long-run steady state`. Locate loops driving oscillation and upstream leverage points that shift equilibrium.
+- **Deliverable**: Key causal chain and feedback loops + non-obvious second-order consequences + leverage point that alters steady state.
+- **Check**: Track two high-risk structures: balancing loops with long delays (which trigger overshoot and oscillation) and reinforcing loops (which trigger runaway cascades or lock-in).
+
+## 12. Incentives & Strategic Equilibrium (激励与多方博弈)
+- **Trigger**: The problem involves adaptive actors (users, partners, competitors, reviewers, or multiple agents) responding in their own interest.
+- **Execution**: Write each actor's real objective, cost structure, and information asymmetry. Ask: **what is each actor's lowest-effort, highest-payoff best response under these rules?** Project two steps forward along mutual best responses to see which equilibrium the system settles into.
+- **Deliverable**: Each actor's true incentives and best response + resulting steady-state equilibrium + rule adjustments that align incentives naturally.
+- **Check**: Predict behavior from actual costs and payoffs; any design relying on an actor to voluntarily absorb ongoing loss will drift away from the intended equilibrium.

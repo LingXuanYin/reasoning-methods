@@ -1,31 +1,39 @@
-# 结构、表征与量级（理清乱局、抓出主导骨架）
+# Structure, Representation & Magnitude (结构、表征与量级)
 
-## 5. 正交拆解与操作化（Orthogonal Decomposition & Operationalization）
-- **适用局面**：需求、理论或系统缠成乱麻，核心词模糊（「更好」「更稳」「太慢」「体验差」），讨论各说各话。
-- **核心动作**：先把模糊形容词操作化为可观测、可比较的具体指标或行为；再选定**同一条正交切分轴**把整体切干净（互不重叠、覆盖完整），标出块间耦合，并在拆解后重组成更简洁的整体结构。
-- **必出产物**：可测定义 + 正交分块与关键耦合 + 重组后的清晰新结构（拆后必合）。
-- **做实关键**：若某两块边界说不清，说明切分轴混入了两个维度，换一条单一轴重切。
+Untangle fuzzy problems, strip legacy bloat, collapse special-case branches into symmetric primitives, switch representations when stuck, stress-test limits, and isolate dominant terms.
 
-## 6. 去惯例重构（Constraint Stripping）
-- **适用局面**：旧方案越改越肿、补丁叠补丁，或大家都在沿用沉重的行业默认做法。
-- **核心动作**：把所有约束拆成两列——**硬约束**（物理极限、真实目标、不可破的硬需求）与**继承约束**（历史包袱、默认流程、行业惯例）；将继承约束和冗余环节清零，仅从硬约束出发重新搭出最简解。
-- **必出产物**：硬约束 vs 可拆惯例清单 + 直接删掉的环节 + 从硬约束重建的极简方案。
-- **做实关键**：先做减法（追问哪些环节根本可以不存在），再针对留下来的核心环节做优化。
+## 5. Orthogonal Decomposition & Operationalization (正交拆解与操作化)
+- **Trigger**: Requirements, theories, or systems are tangled, key terms are vague ("better", "more stable", "too slow", "poor UX"), and discussion talks past itself.
+- **Execution**: Operationalize vague adjectives into observable, comparable metrics or behaviors. Select a **single orthogonal cutting axis** to partition the whole cleanly (mutually exclusive, collectively exhaustive), mark cross-block couplings, and recompose into a simpler overall structure.
+- **Deliverable**: Measurable definitions + orthogonal blocks with key couplings + a cleaner recomposed structure (recompose after splitting).
+- **Check**: Blurry boundaries between two blocks signal that two dimensions are mixed into one axis—pick one clean axis and re-cut.
 
-## 7. 升降维与换表征（Abstraction Shift & Re-representation）
-- **适用局面**：同一思路反复打转没进展，被细枝末节淹没或被概念绕晕。
-- **核心动作**：主动切换观察层级或表达载体——**降维**先解 `N=1` 或极简玩具特例看穿结构；**升维**抽掉具体名词看一般形式与对称性；**换表征**把散乱叙述转成状态机、因果图、矩阵、时序流或方程。
-- **必出产物**：切换后的新表征或特例解 + 在新视角下立刻显露的规律或解法。
-- **做实关键**：换表征成功的标志，是原本纠缠难清的约束在新载体里变成一眼可见的几何或代数关系。
+## 6. Constraint Stripping (去惯例重构)
+- **Trigger**: A legacy design keeps accumulating patches, or everyone defaults to heavy industry conventions.
+- **Execution**: Divide all constraints into two columns: **hard constraints** (physical limits, real goals, non-negotiable requirements) versus **inherited conventions** (historical baggage, default workflows, assumed norms). Zero out inherited conventions and redundant steps, then rebuild the minimal design from hard constraints alone.
+- **Deliverable**: Hard-constraint vs. removable-convention list + deleted steps + minimal solution rebuilt from hard constraints.
+- **Check**: Subtract before optimizing—confirm which steps can disappear entirely before tuning the remaining core.
 
-## 8. 极限推演与不变量（Limiting Cases & Invariants）
-- **适用局面**：方案看着「好像都行」，或者隐蔽瓶颈与结构脆弱点藏得很深。
-- **核心动作**：把关键变量（规模、并发、时间、成本、噪声、样本数）推到 `0`、`1`、`∞` 或 100×，观察哪一处最先崩断；同时找出无论怎么变化都**必须守恒的不变量**（总时间、信息量、资源上限、状态守恒）。
-- **必出产物**：极限下的最先断裂点（当前核心瓶颈）+ 守恒不变量（据此直接排除违反守恒律的路线）。
-- **做实关键**：推到极限仍不断的那部分结构，就是整个设计最值得押注的骨架。
+## 7. Abstraction Shift & Re-representation (升降维与换表征)
+- **Trigger**: Analysis spins in place within one framing, overwhelmed by details or tangled prose.
+- **Execution**: Deliberately shift abstraction level or representation medium: **step down** to `N=1` or a minimal toy case to expose core mechanics; **step up** by stripping domain nouns to reveal general form and symmetry; **re-represent** prose as a state machine, causal graph, matrix, timeline, or equation.
+- **Deliverable**: The new representation or toy-case solution + the pattern or solution that becomes immediately visible in it.
+- **Check**: Re-representation succeeds when formerly tangled constraints collapse into a direct geometric, topological, or algebraic relation.
 
-## 9. 量级估算与主导项（Order-of-Magnitude & Dominance）
-- **适用局面**：讨论陷入次要细节、难判方案值不值或做不做得到，或多项因素被并列成同等权重。
-- **核心动作**：用粗略但真实的物理、工程或业务参数写出显式算式（容许 2–3× 误差），算出各分量数量级，揪出占盘子 80%+ 的**主导项或唯一硬瓶颈**；把比主导项小一个数量级以上的因素先搁置。
-- **必出产物**：一行显式估算算式 + 唯一主导项/硬瓶颈 + 由此收拢的优先级判断。
-- **做实关键**：即便只有上下界区间，也先写出区间算式，让数量级决定精力投向。
+## 8. Limiting Cases & Invariants (极限推演与不变量)
+- **Trigger**: Candidate solutions all appear workable, while real bottlenecks or structural fragility remain hidden.
+- **Execution**: Push key variables (scale, concurrency, time, cost, noise, sample count) to `0`, `1`, `∞`, or `100×` to expose what fails first. In parallel, identify **conserved invariants** (total time, information bounds, resource ceilings, state conservation) that hold under all transformations.
+- **Deliverable**: First failure point at the extreme (the true bottleneck) + conserved invariants used to prune violating routes immediately.
+- **Check**: The structure that stays intact at the extreme is the core skeleton worth betting on.
+
+## 9. Fermi / Order-of-Magnitude & Dominance (量级估算与主导项)
+- **Trigger**: Debate stalls on minor details, feasibility or worth is unclear, or many factors receive equal weight.
+- **Execution**: Write an explicit estimation formula using rough but realistic physical, engineering, or business parameters (2–3× tolerance is acceptable). Compute magnitudes to isolate the **dominant term or sole hard bottleneck** representing 80%+ of the total, and defer terms at least an order of magnitude smaller.
+- **Deliverable**: One-line explicit estimation equation + single dominant term/bottleneck + resulting priority call.
+- **Check**: Even when only upper and lower bounds exist, write the interval formula explicitly so relative scale directs effort.
+
+## 17. Symmetric Primitive Collapse (对称原语归约)
+- **Trigger**: Every new edge case, failure mode, or review critique spawns another enum, classifier head, mode flag, or `if-else` branch—whack-a-mole patchwork across ML architectures, APIs/compilers, or mechanism/game rules.
+- **Execution**: ① **Tabulate all case-splits**: list every dedicated enum, tag, special rule, and control-flow fork in one table; ② **Extract the shared state transformation**: strip human taxonomic labels to find the single underlying isomorphic operation all branches perform on the state space, reducing branches to distinct value regimes of one symmetric operator; ③ **Replace branch rules with conservation tension**: pair task utility against an explicit resource/description-length/complexity cost so distinct phenomena differentiate automatically into their own steady states under optimization or runtime pressure.
+- **Deliverable**: Deleted enum/branch list + the unified symmetric operator and conservation cost + back-substitution table verifying every original edge case emerges without cross-talk or degenerate collapse.
+- **Check**: Zero dedicated branches remain for the covered edge cases; if merging two branches causes cross-talk, add the missing orthogonal degree of freedom to the underlying state (e.g., decoupling instance identity from type anchor) rather than restoring a hardcoded `if-else`.
